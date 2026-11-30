@@ -4,6 +4,32 @@
 <publisher><name>Inlinex</name><favicon>https://inlinexskate.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+<review_id>ix-8b42058cfc7f</review_id>
+<reviewer><name>Matt</name></reviewer>
+<review_timestamp>2026-11-29T00:52:25Z</review_timestamp>
+<content>Excellent quality wheels, they roll very fast and smooth and grip well through corners due to the extra wide profile! You can't go wrong with Undercover, the best! Checkout the video comparison between an Iqon Access 110mm wheel and the 20Six wheel with the wider profile. You can see how much wider the profile is!</content>
+<review_url type="singleton">https://inlinexskate.com/products/undercover-vortex-20six-110mm-wheels#ix-reviews</review_url>
+<reviewer_images><reviewer_image><url>https://cdn.shopify.com/s/files/1/0439/2773/files/review-62b868d614934d2d.jpg?v=1795913346</url></reviewer_image><reviewer_image><url>https://cdn.shopify.com/s/files/1/0439/2773/files/review-987da4f8b6806c16.jpg?v=1795913346</url></reviewer_image></reviewer_images>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>4040333617915</mpn></mpns><brands><brand>Undercover</brand></brands></product_ids><product_name>Undercover Vortex 20Six 110mm/85A Wheels (Pack of 3)</product_name><product_url>https://inlinexskate.com/products/undercover-vortex-20six-110mm-wheels</product_url></product></products>
+<is_spam>false</is_spam>
+<is_incentivized_review>true</is_incentivized_review>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-0f4d6f9bbc8b</review_id>
+<reviewer><name>Matt</name></reviewer>
+<review_timestamp>2026-11-29T00:52:24Z</review_timestamp>
+<content>These frames are excellent, very fast with the decode bearings and also super light weight! I own the 4 x 90 (or 3 x 110) version of these frames and I wanted a faster setup for downhill skating with 4 x 110, so this is perfect! Also, the silver looks very nice!</content>
+<review_url type="singleton">https://inlinexskate.com/products/iqon-decode-pro-110-165mm-frame#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>4260726261536</mpn><mpn>4260726261529</mpn><mpn>4260726261079</mpn><mpn>4260726261062</mpn></mpns><brands><brand>Iqon</brand></brands></product_ids><product_name>Iqon Decode Pro 110 165mm Frame</product_name><product_url>https://inlinexskate.com/products/iqon-decode-pro-110-165mm-frame</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
 <review_id>ix-5baf9e3248a0</review_id>
 <reviewer><name>Mike Yang</name></reviewer>
 <review_timestamp>2026-11-28T07:17:50Z</review_timestamp>
