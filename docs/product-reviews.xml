@@ -4,6 +4,66 @@
 <publisher><name>Inlinex</name><favicon>https://inlinexskate.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+<review_id>ix-7f0540cda3fb</review_id>
+<reviewer><name>William O.</name></reviewer>
+<review_timestamp>2026-12-04T11:09:11Z</review_timestamp>
+<content>Very useful and easy to install</content>
+<review_url type="singleton">https://inlinexskate.com/products/powerslide13cmbucklestrap#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>4040333448175</mpn></mpns><brands><brand>Powerslide</brand></brands></product_ids><product_name>Powerslide 13cm Buckle Strap</product_name><product_url>https://inlinexskate.com/products/powerslide13cmbucklestrap</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-0502b2c006eb</review_id>
+<reviewer><name>William O.</name></reviewer>
+<review_timestamp>2026-12-04T11:09:10Z</review_timestamp>
+<content>These ceramic bearings rolled great through 2 weeks of rather wet Singapore weather.  I recommend them.</content>
+<review_url type="singleton">https://inlinexskate.com/products/swings-just-swings-ceramics-16-pack-bearings#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>4040333617076</mpn></mpns><brands><brand>Swings</brand></brands></product_ids><product_name>Swings Just Swings Ceramics 16-pack Bearings</product_name><product_url>https://inlinexskate.com/products/swings-just-swings-ceramics-16-pack-bearings</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-ab2a8e39560b</review_id>
+<reviewer><name>William O.</name></reviewer>
+<review_timestamp>2026-12-04T11:09:10Z</review_timestamp>
+<content>Useful and easy to install.</content>
+<review_url type="singleton">https://inlinexskate.com/products/powerslide-crown-buckle-1#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>4040333564066</mpn><mpn>4040333564073</mpn></mpns><brands><brand>Powerslide</brand></brands></product_ids><product_name>Powerslide Crown Buckle</product_name><product_url>https://inlinexskate.com/products/powerslide-crown-buckle-1</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-d5e88903dfd3</review_id>
+<reviewer><name>William O.</name></reviewer>
+<review_timestamp>2026-12-04T11:09:10Z</review_timestamp>
+<content>Good rain wheels -- useful for the wet trails encountered in Singapore -- but maybe not quite as good as the MPC Storm Surge (not available here), perhaps. With that, these Powerslide wheels are quite a bit cheaper than those and were effective.  After the second or third usage, when the edges got smoother, they slipped, but rotating the wheels after each use helped.</content>
+<review_url type="singleton">https://inlinexskate.com/products/powerslide-torrent-rain-84a-wheels-125mm-pack-of-6#ix-reviews</review_url>
+<ratings><overall min="1" max="5">4</overall></ratings>
+<products><product><product_ids><mpns><mpn>4040333491904</mpn></mpns><brands><brand>Powerslide</brand></brands></product_ids><product_name>Powerslide Torrent Rain 84A Wheels - 125mm (Pack of 6)</product_name><product_url>https://inlinexskate.com/products/powerslide-torrent-rain-84a-wheels-125mm-pack-of-6</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-71713b4977f8</review_id>
+<reviewer><name>Kimberly G.</name></reviewer>
+<review_timestamp>2026-12-04T06:46:17Z</review_timestamp>
+<content>They are great. I'm a new again inline skater and returned a pair of beginner, but name brand skates for these. So much better! These fit so nice and snug, and I'm very happy. They are also super cute; I love how they look.</content>
+<review_url type="singleton">https://inlinexskate.com/products/flying-eagle-x5s-pro-funky-skates#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>6936335123555</mpn><mpn>6936335123562</mpn><mpn>6936335123579</mpn><mpn>6936335123586</mpn><mpn>6936335123593</mpn><mpn>6936335123609</mpn><mpn>6936335123616</mpn></mpns><brands><brand>Flying Eagle</brand></brands></product_ids><product_name>Flying Eagle X5 Shrike Pro Funky Skates</product_name><product_url>https://inlinexskate.com/products/flying-eagle-x5s-pro-funky-skates</product_url></product><product><product_ids><mpns><mpn>6936335123449</mpn><mpn>6936335123456</mpn><mpn>6936335123463</mpn><mpn>6936335123470</mpn><mpn>6936335123487</mpn><mpn>6936335123494</mpn><mpn>6936335123500</mpn><mpn>6936335123517</mpn><mpn>6936335123524</mpn><mpn>6936335123531</mpn><mpn>6936335123548</mpn></mpns><brands><brand>Flying Eagle</brand></brands></product_ids><product_name>Flying Eagle X5 Shrike Pro Black Cloud Skates</product_name><product_url>https://inlinexskate.com/products/flying-eagle-shrike-pro-black-cloud-skates</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
 <review_id>ix-0511ebb474fa</review_id>
 <reviewer><name>Kiefer C.</name></reviewer>
 <review_timestamp>2026-12-02T12:26:19Z</review_timestamp>
@@ -3564,7 +3624,7 @@ Let's skate! </content>
 <content>Exceptional service!</content>
 <review_url type="singleton">https://inlinexskate.com/products/bladerunner-aurora-w-black-ice-skates#ix-reviews</review_url>
 <ratings><overall min="1" max="5">5</overall></ratings>
-<products><product><product_ids><mpns><mpn>8050459878479</mpn><mpn>8050459878486</mpn><mpn>8050459878493</mpn><mpn>8050459878509</mpn><mpn>8050459878516</mpn><mpn>8050459878523</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W Black Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-black-ice-skates</product_url></product><product><product_ids><mpns><mpn>8050459878530</mpn><mpn>8050459878547</mpn><mpn>8050459878554</mpn><mpn>8050459878561</mpn><mpn>8050459878578</mpn><mpn>8050459878585</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W White Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-white-ice-skates</product_url></product></products>
+<products><product><product_ids><mpns><mpn>8050459878479</mpn><mpn>8059791075362</mpn><mpn>8059791075355</mpn><mpn>8059791075348</mpn><mpn>8059791075331</mpn><mpn>8059791075324</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W Black Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-black-ice-skates</product_url></product><product><product_ids><mpns><mpn>8050459878530</mpn><mpn>8059791075195</mpn><mpn>8059791075188</mpn><mpn>8059791075171</mpn><mpn>8059791075164</mpn><mpn>8059791075515</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W White Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-white-ice-skates</product_url></product></products>
 <is_spam>false</is_spam>
 
 <collection_method>post_fulfillment</collection_method>
@@ -5012,7 +5072,7 @@ Stickers would have been cool.</content>
 <content>Very good purchase. Totally worth it. </content>
 <review_url type="singleton">https://inlinexskate.com/products/bladerunner-aurora-w-white-ice-skates#ix-reviews</review_url>
 <ratings><overall min="1" max="5">5</overall></ratings>
-<products><product><product_ids><mpns><mpn>8050459878530</mpn><mpn>8050459878547</mpn><mpn>8050459878554</mpn><mpn>8050459878561</mpn><mpn>8050459878578</mpn><mpn>8050459878585</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W White Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-white-ice-skates</product_url></product><product><product_ids><mpns><mpn>8050459878479</mpn><mpn>8050459878486</mpn><mpn>8050459878493</mpn><mpn>8050459878509</mpn><mpn>8050459878516</mpn><mpn>8050459878523</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W Black Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-black-ice-skates</product_url></product></products>
+<products><product><product_ids><mpns><mpn>8050459878530</mpn><mpn>8059791075195</mpn><mpn>8059791075188</mpn><mpn>8059791075171</mpn><mpn>8059791075164</mpn><mpn>8059791075515</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W White Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-white-ice-skates</product_url></product><product><product_ids><mpns><mpn>8050459878479</mpn><mpn>8059791075362</mpn><mpn>8059791075355</mpn><mpn>8059791075348</mpn><mpn>8059791075331</mpn><mpn>8059791075324</mpn></mpns><brands><brand>Bladerunner</brand></brands></product_ids><product_name>Bladerunner Aurora W Black Ice Skates</product_name><product_url>https://inlinexskate.com/products/bladerunner-aurora-w-black-ice-skates</product_url></product></products>
 <is_spam>false</is_spam>
 
 <collection_method>post_fulfillment</collection_method>
