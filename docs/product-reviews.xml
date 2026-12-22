@@ -4,6 +4,31 @@
 <publisher><name>Inlinex</name><favicon>https://inlinexskate.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+<review_id>ix-bd0cdc15bf60</review_id>
+<reviewer><name>Scott W.</name></reviewer>
+<review_timestamp>2026-12-22T02:20:19Z</review_timestamp>
+<content>Awesome soft light!</content>
+<review_url type="singleton">https://inlinexskate.com/products/luminous-led-duo-84mm-wheels#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>3701118834774</mpn><mpn>3701118834705</mpn><mpn>3701118835047</mpn><mpn>3701118834965</mpn></mpns><brands><brand>Luminous</brand></brands></product_ids><product_name>Luminous LED Duo 84mm/85A Wheels (Pack of 4)</product_name><product_url>https://inlinexskate.com/products/luminous-led-duo-84mm-wheels</product_url></product></products>
+<is_spam>false</is_spam>
+<is_incentivized_review>true</is_incentivized_review>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-0b05fafd86eb</review_id>
+<reviewer><name>Scott W.</name></reviewer>
+<review_timestamp>2026-12-22T02:20:19Z</review_timestamp>
+<content>Smooth + fast bearings!</content>
+<review_url type="singleton">https://inlinexskate.com/products/rollerblade-hydrogen-ilq-9-pro-bearings#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>8059791090563</mpn></mpns><brands><brand>Rollerblade</brand></brands></product_ids><product_name>Rollerblade Hydrogen ILQ 9 Pro Bearings</product_name><product_url>https://inlinexskate.com/products/rollerblade-hydrogen-ilq-9-pro-bearings</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
 <review_id>ix-609a50ab5e51</review_id>
 <reviewer><name>Glen M.</name></reviewer>
 <review_timestamp>2026-12-21T10:37:02Z</review_timestamp>
