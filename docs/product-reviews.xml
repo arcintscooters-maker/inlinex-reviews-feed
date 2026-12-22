@@ -4,6 +4,54 @@
 <publisher><name>Inlinex</name><favicon>https://inlinexskate.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+<review_id>ix-609a50ab5e51</review_id>
+<reviewer><name>Glen M.</name></reviewer>
+<review_timestamp>2026-12-21T10:37:02Z</review_timestamp>
+<content>Extremely quick shipping and very responsive to questions. Best online skateshop right now👌</content>
+<review_url type="singleton">https://inlinexskate.com/products/nn-165-ninja-90-vm-ws-frames#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>ST90BM</mpn><mpn>ST90NM</mpn></mpns><brands><brand>NN</brand></brands></product_ids><product_name>NN 165 Ninja 90 Frames</product_name><product_url>https://inlinexskate.com/products/nn-165-ninja-90-vm-ws-frames</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-c0c057557d75</review_id>
+<reviewer><name>James H</name></reviewer>
+<review_timestamp>2026-12-21T00:21:40Z</review_timestamp>
+<content>Nice and smooth</content>
+<review_url type="singleton">https://inlinexskate.com/products/wickedabec9bearings#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>wicked-abec-9-bearings</mpn><mpn>4040333480830</mpn><mpn>4040333480809</mpn></mpns><brands><brand>Wicked</brand></brands></product_ids><product_name>Wicked ABEC 9 Bearings</product_name><product_url>https://inlinexskate.com/products/wickedabec9bearings</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-77444dd285b7</review_id>
+<reviewer><name>James H</name></reviewer>
+<review_timestamp>2026-12-21T00:21:40Z</review_timestamp>
+<content>Good upgrade to the standard one i had</content>
+<review_url type="singleton">https://inlinexskate.com/products/rollerblade-twister-edge-45-mid-buckle-strap-1#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>8050459541793</mpn><mpn>8050459708042</mpn></mpns><brands><brand>Rollerblade</brand></brands></product_ids><product_name>Rollerblade Twister EDGE 45 Mid Buckle Strap</product_name><product_url>https://inlinexskate.com/products/rollerblade-twister-edge-45-mid-buckle-strap-1</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-32b24c8aa8e0</review_id>
+<reviewer><name>James H</name></reviewer>
+<review_timestamp>2026-12-21T00:21:39Z</review_timestamp>
+<content>Look great at night</content>
+<review_url type="singleton">https://inlinexskate.com/products/luminousled80mmwheels#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>3701118881013</mpn><mpn>3701118816510</mpn><mpn>3701118816527</mpn><mpn>3701118811867</mpn><mpn>3701118816534</mpn><mpn>3701118811874</mpn><mpn>3701118816565</mpn><mpn>3701118811898</mpn><mpn>3701118880672</mpn><mpn>3701118823365</mpn><mpn>3701118823358</mpn><mpn>3701118816886</mpn><mpn>3701118880719</mpn><mpn>3701118880702</mpn><mpn>3701118880658</mpn><mpn>3701118829039</mpn><mpn>3701118823266</mpn><mpn>3701118880993</mpn></mpns><brands><brand>Luminous</brand></brands></product_ids><product_name>Luminous LED 80mm/85A Wheels (Pack of 4)</product_name><product_url>https://inlinexskate.com/products/luminousled80mmwheels</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
 <review_id>ix-bb47629b1190</review_id>
 <reviewer><name>Chester</name></reviewer>
 <review_timestamp>2026-12-19T09:15:34Z</review_timestamp>
