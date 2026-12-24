@@ -4,6 +4,42 @@
 <publisher><name>Inlinex</name><favicon>https://inlinexskate.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+<review_id>ix-18cacf418b3c</review_id>
+<reviewer><name>Essie H.</name></reviewer>
+<review_timestamp>2026-12-24T23:04:56Z</review_timestamp>
+<content>Great customer service, epic bladles arrived so fast and in time for Xmas -  thanks!</content>
+<review_url type="singleton">https://inlinexskate.com/products/fr-spin-white-skates#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>3701118825468</mpn><mpn>3701118825451</mpn><mpn>3701118825444</mpn><mpn>3701118825437</mpn><mpn>3701118825420</mpn><mpn>3701118825413</mpn><mpn>3701118825406</mpn><mpn>3701118825390</mpn><mpn>3701118825383</mpn><mpn>3701118825376</mpn><mpn>3701118825369</mpn></mpns><brands><brand>FR</brand></brands></product_ids><product_name>FR Spin White Skates</product_name><product_url>https://inlinexskate.com/products/fr-spin-white-skates</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-66d1d24a8923</review_id>
+<reviewer><name>Judy Ngo</name></reviewer>
+<review_timestamp>2026-12-24T08:53:22Z</review_timestamp>
+<content>Smooth wheels</content>
+<review_url type="singleton">https://inlinexskate.com/products/flying-eagle-s3-cosmo-blue-skates#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>6936335126112</mpn><mpn>6936335126129</mpn><mpn>6936335126136</mpn></mpns><brands><brand>Flying Eagle</brand></brands></product_ids><product_name>Flying Eagle S3+ Cosmo Blue Skates</product_name><product_url>https://inlinexskate.com/products/flying-eagle-s3-cosmo-blue-skates</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-8ef0faacde69</review_id>
+<reviewer><name>Judy Ngo</name></reviewer>
+<review_timestamp>2026-12-24T08:53:22Z</review_timestamp>
+<content>Nice skates.</content>
+<review_url type="singleton">https://inlinexskate.com/products/flying-eagle-bkb-k8s-pink-skates#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>6936335117172</mpn><mpn>6936335117189</mpn><mpn>6936335117196</mpn></mpns><brands><brand>Flying Eagle</brand></brands></product_ids><product_name>Flying Eagle BKB K8S Pink Skates</product_name><product_url>https://inlinexskate.com/products/flying-eagle-bkb-k8s-pink-skates</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
 <review_id>ix-bd0cdc15bf60</review_id>
 <reviewer><name>Scott W.</name></reviewer>
 <review_timestamp>2026-12-22T02:20:19Z</review_timestamp>
