@@ -4,6 +4,32 @@
 <publisher><name>Inlinex</name><favicon>https://inlinexskate.com/favicon.ico</favicon></publisher>
 <reviews>
 <review>
+<review_id>ix-04805ab8ae79</review_id>
+<reviewer><name>Boon T.</name></reviewer>
+<review_timestamp>2026-12-28T14:31:49Z</review_timestamp>
+<content>Good fit, sturdy and pretty good wheels! Tried it in person at Inlinex and happy to purchase it.</content>
+<review_url type="singleton">https://inlinexskate.com/products/fr-2-80-v2-skates#ix-reviews</review_url>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>3701118836099</mpn><mpn>3701118836082</mpn><mpn>3701118836075</mpn><mpn>3701118836068</mpn><mpn>3701118836051</mpn><mpn>3701118836044</mpn><mpn>3701118836037</mpn><mpn>3701118836020</mpn><mpn>3701118836013</mpn><mpn>3701118836006</mpn><mpn>3701118835993</mpn><mpn>3701118835986</mpn><mpn>3701118835979</mpn><mpn>3701118836105</mpn></mpns><brands><brand>FR</brand></brands></product_ids><product_name>FR 2 80 V2 Skates</product_name><product_url>https://inlinexskate.com/products/fr-2-80-v2-skates</product_url></product></products>
+<is_spam>false</is_spam>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
+<review_id>ix-14a5a36bb575</review_id>
+<reviewer><name>Putri I.</name></reviewer>
+<review_timestamp>2026-12-28T11:06:21Z</review_timestamp>
+<content>Great wheels! They help improve performance and speed while providing a smooth and comfortable riding experience. The quality is impressive, and they feel very comfortable to use. Definitely worth it!</content>
+<review_url type="singleton">https://inlinexskate.com/products/fr-manao-niu-2-components-100mm-wheels#ix-reviews</review_url>
+<reviewer_images><reviewer_image><url>https://cdn.shopify.com/s/files/1/0439/2773/files/review-f2bcb921deb85309.jpg?v=1798455870</url></reviewer_image></reviewer_images>
+<ratings><overall min="1" max="5">5</overall></ratings>
+<products><product><product_ids><mpns><mpn>4262518870438</mpn><mpn>4262518870353</mpn></mpns><brands><brand>Manao</brand></brands></product_ids><product_name>Manao Niu 2 Components 100mm Wheels</product_name><product_url>https://inlinexskate.com/products/fr-manao-niu-2-components-100mm-wheels</product_url></product></products>
+<is_spam>false</is_spam>
+<is_incentivized_review>true</is_incentivized_review>
+
+<collection_method>post_fulfillment</collection_method>
+</review>
+<review>
 <review_id>ix-539b8411bfa3</review_id>
 <reviewer><name>Dustin N.</name></reviewer>
 <review_timestamp>2026-12-27T17:09:16Z</review_timestamp>
